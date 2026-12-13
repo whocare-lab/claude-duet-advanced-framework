@@ -47,6 +47,24 @@
 6. **個人瑣事（如訂票）表現較弱**，它是為工作設計的（S2、S4）。
 7. **背景工作吃用量**：早報與 check-ins 計入「每週」限額，不計入五小時限額（S1）。
 
+## 中英介面名稱對照
+
+依官方繁體中文說明中心（S11，2026-12-14 查證）。App 實際畫面若有差異，以 App 為準。
+
+| 英文 | 繁體中文 |
+|---|---|
+| Settings > Rules | 設定 > 規則（也可能顯示「規則和指示」） |
+| Settings > Usage | 設定 > 使用量 |
+| Tasks | 工作 |
+| Make | 製作 |
+| Channels | 頻道 |
+| Morning brief | 晨間簡報 |
+| Change Claude's access | 變更 Claude 的存取權 |
+| Turn off Claude Duet | 關閉 Claude Duet |
+| Allow once | 允許一次 |
+
+> 本框架內文中的 Tasks 分頁＝「工作」分頁、Make 分頁＝「製作」分頁、早報＝「晨間簡報」。
+
 ## 中斷開關
 
 - 想喊停：設定中可暫停所有排程任務、check-ins 與早報，資料保留（S1）。
